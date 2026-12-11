@@ -1,0 +1,31 @@
+name: RatsiyaSpike
+options:
+  bundleIdPrefix: ua.com.deepcloud
+  deploymentTarget:
+    iOS: "18.0"
+settings:
+  base:
+    DEVELOPMENT_TEAM: JGDDG2VK79
+    CODE_SIGN_STYLE: Automatic
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "0.1"
+    CURRENT_PROJECT_VERSION: "1"
+targets:
+  RatsiyaSpike:
+    type: application
+    platform: iOS
+    sources: [Sources]
+    info:
+      path: Sources/Info.plist
+      properties:
+        CFBundleDisplayName: "Рація Спайк"
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+        NSMicrophoneUsageDescription: "Рація слухає вас, поки ви тримаєте кнопку."
+        NSSpeechRecognitionUsageDescription: "Розпізнавання мовлення на пристрої для перекладу."
+        NSLocalNetworkUsageDescription: "Пошук рацій поруч."
+        NSBonjourServices: ["_ratsiya._tcp", "_ratsiya._udp"]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: ua.com.deepcloud.ratsiyaspike
+        TARGETED_DEVICE_FAMILY: "1"
